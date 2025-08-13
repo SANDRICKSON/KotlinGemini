@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Gemini AI</string>
+    <string-array name="model_list">
+
+        <item>gemini-2-flash</item>
+        <item>gemini-2.5-flash</item>
+    </string-array>
+
+</resources>
